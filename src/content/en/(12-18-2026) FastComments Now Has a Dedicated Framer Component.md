@@ -12,8 +12,8 @@ FastComments is now a free component on the Framer Marketplace. Drop it on a pag
 
 ### What's New
 
-FastComments now has a native Framer code component, `FastComments`, listed as a free component on the
-<a href="https://www.framer.com/marketplace/components/fastcomments/" target="_blank">Framer Marketplace</a>. You add it
+FastComments now has a native Framer code component for adding comments to a Framer site. It's called `FastComments`,
+and it's listed as a free component on the <a href="https://www.framer.com/marketplace/components/fastcomments/" target="_blank">Framer Marketplace</a>. You add it
 to your project, drop it on a page, and configure it from the properties panel. No code needed.
 
 Before this, installing FastComments on a Framer site meant pasting an HTML snippet into an Embed block. Framer's Embed
